@@ -1,0 +1,1 @@
+const assert=require('assert/strict');const {isAllowedRequest}=require('./privacy');assert(isAllowedRequest('http://127.0.0.1:8777/official/',8777));for(const u of ['https://example.com/collect','wss://example.com/socket','http://127.0.0.1:9999/','http://127.0.0.1.evil.test:8777/'])assert(!isAllowedRequest(u,8777));console.log('PASS local-only network boundary');

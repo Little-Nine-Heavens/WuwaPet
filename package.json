@@ -1,0 +1,12 @@
+{
+  "name": "wuwapet-source-modules",
+  "version": "2.2.14",
+  "private": true,
+  "description": "Selected desktop pet infrastructure sources; no proprietary assets or frontend.",
+  "scripts": {
+    "check": "node --check main.js && node --check preload.js && node --check server.js && node --check privacy.js && node test-privacy.cjs"
+  },
+  "devDependencies": {
+    "electron": "33.4.11"
+  }
+}

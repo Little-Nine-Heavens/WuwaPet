@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+assets/
+official_ui/
+*.exe
+*.dll
+*.zip
+*.log
+*.jsonl
+*.bak
+*.tmp
+pet_config.json*
+presets.json
+save.json
+.env*
